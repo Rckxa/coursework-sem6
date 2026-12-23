@@ -1,0 +1,3 @@
+SERIES_CODE,SERIES_NAME,COUNTRY,FREQUENCY,UNIT,REFERENCE_PERIOD,S_ADJUSTMENT,file
+CHN.IND.YOY_PCH_PT.M,"Industrial Production, Production index, Year-over-year (YOY) percent change","China, People's Republic of",Monthly,Percent,,,dataset_2026-12-16T19_25_32.686221074Z_DEFAULT_INTEGRATION_IMF.STA_PI_2.0.0.csv
+CHN.IND.IX.M,"Industrial Production, Production index","China, People's Republic of",Monthly,Index,2010=100,,dataset_2026-12-16T19_25_32.686221074Z_DEFAULT_INTEGRATION_IMF.STA_PI_2.0.0.csv

@@ -1,0 +1,26 @@
+year,Copper_production,edition,file,sheet,cell,year_header,country_label,cell_flag,period_note
+1998,315000.0,2002,coppemyb02r.xls,Table20,C97,1998,Zambia:,9,Fiscal year begins April 1
+1999,280000.0,2003,coppemyb03.xls,T20,C97,1999,Zambia:,9,Fiscal year begins April 1
+2000,249100.0,2004,coppemyb04.xls,T20,C92,2000,Zambia:,,
+2001,312000.0,2005,coppemyb05.xls,T20,C88,2001,Zambia:,7,Fiscal year begins April 1
+2002,330000.0,2006,myb1-2006-coppe.xls,T20,C88,2002,Zambia:,,
+2003,378000.0,2007,myb1-2007-coppe.xls,T20,C86,2003,Zambia:,r,
+2004,402900.0,2008,myb1-2008-coppe.xls,T20,C90,2004,Zambia:,,
+2005,432000.0,2009,myb1-2009-coppe.xls,T20,C103,2005,Zambia:e,,
+2006,474000.0,2010,myb1-2010-coppe.xls,T20,C102,2006,Zambia:,,
+2007,509000.0,2011,myb1-2011-coppe.xls,T20,C101,2007,Zambia:e,,
+2008,534000.0,2012,myb1-2012-coppe.xls,T20,C104,2008,Zambia:e,,
+2009,698000.0,2013,myb1-2013-coppe.xls,T20,C123,2009,Zambia:e,,
+2010,672000.0,2014,myb1-2014-coppe.xls,T20,C123,2010,Zambia:e,r,
+2011,663000.0,2015,myb1-2015-coppe.xlsx,T20,C138,2011,Zambia:e,,
+2012,695200.0,2016,myb1-2016-coppe.xls,T20,C126,2012,Zambia:,r,
+2013,759800.0,2017,myb1-2017-copper.xlsx,T20,C135,2013,Zambia:,,
+2014,707100.0,2018,myb1-2018-copper.xlsx,T20,C135,2014,Zambia:,,
+2015,717300.0,2019,myb1-2019-copper.xlsx,T20,C136,2015,Zambia:,,
+2016,791300.0,2020,myb1-2020-copper.xlsx,T20,C124,2016,Zambia:,r,
+2017,829700.0,2021,myb1-2021-copper.xlsx,T20,C123,2017,Zambia:,,
+2018,887300.0,2022,myb1-2022-copper.xlsx,T20,C122,2018,Zambia:,,
+2019,799900.0,2022,myb1-2022-copper.xlsx,T20,E122,2019,Zambia:,,
+2020,852700.0,2022,myb1-2022-copper.xlsx,T20,G122,2020,Zambia:,,
+2021,841500.0,2022,myb1-2022-copper.xlsx,T20,I122,2021,Zambia:,,
+2022,797000.0,2022,myb1-2022-copper.xlsx,T20,K122,2022,Zambia:,,

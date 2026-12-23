@@ -1,0 +1,18 @@
+indicator,frequency,first_valid,last_valid,observations,missing
+GDP_Zambia,annual,1990,2025,36,0
+GDP_China,annual,1990,2025,36,0
+GDP_SA,annual,1990,2025,36,0
+GDP_DRC,annual,1990,2025,36,0
+FDI,annual,1990,2025,36,0
+External_debt,annual,1990,2025,36,0
+ODA,annual,1990,2023,34,2
+Reserves,annual,1990,2024,30,6
+Debt_service,annual,1990,2025,31,5
+Exchange_rate,annual,1990,2025,36,0
+Inflation,annual,1990,2025,36,0
+Copper_price,monthly,1992-01-01 00:00:00,2025-12-01 00:00:00,408,24
+Oil_price,monthly,1992-01-01 00:00:00,2025-12-01 00:00:00,408,24
+Fed_rate,monthly,1990-01-01 00:00:00,2025-12-01 00:00:00,432,0
+SOFR,daily,2018-04-03 00:00:00,2025-12-31 00:00:00,1935,7457
+VIX,daily,1990-01-02 00:00:00,2025-12-31 00:00:00,9092,300
+Dollar_index,daily,2006-01-02 00:00:00,2025-12-31 00:00:00,5013,4379

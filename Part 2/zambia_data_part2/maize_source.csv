@@ -1,0 +1,106 @@
+Domain Code,Domain,Area Code (M49),Area,Element Code,Element,Item Code (CPC),Item,Year Code,Year,Unit,Value,Flag,Flag Description,Note,indicator,file
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),1990,1990,ha,763277.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),1990,1990,kg/ha,1431.6,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),1990,1990,t,1092671.0,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),1991,1991,ha,639390.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),1991,1991,kg/ha,1714.0,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),1991,1991,t,1095908.0,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),1992,1992,ha,661305.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),1992,1992,kg/ha,731.1,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),1992,1992,t,483492.0,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),1993,1993,ha,633326.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),1993,1993,kg/ha,2522.8,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),1993,1993,t,1597767.0,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),1994,1994,ha,679355.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),1994,1994,kg/ha,1502.5,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),1994,1994,t,1020749.0,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),1995,1995,ha,520165.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),1995,1995,kg/ha,1418.5,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),1995,1995,t,737835.0,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),1996,1996,ha,675565.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),1996,1996,kg/ha,2086.4,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),1996,1996,t,1409485.0,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),1997,1997,ha,649039.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),1997,1997,kg/ha,1479.4,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),1997,1997,t,960188.0,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),1998,1998,ha,510372.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),1998,1998,kg/ha,1250.3,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),1998,1998,t,638134.0,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),1999,1999,ha,597454.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),1999,1999,kg/ha,1375.9,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),1999,1999,t,822056.0,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),2000,2000,ha,586907.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),2000,2000,kg/ha,1772.0,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),2000,2000,t,1040000.0,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),2001,2001,ha,582000.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),2001,2001,kg/ha,1378.0,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),2001,2001,t,802000.0,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),2002,2002,ha,362787.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),2002,2002,kg/ha,1670.9,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),2002,2002,t,606172.0,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),2003,2003,ha,671000.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),2003,2003,kg/ha,1725.6,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),2003,2003,t,1157860.0,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),2004,2004,ha,631000.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),2004,2004,kg/ha,1923.9,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),2004,2004,t,1214000.0,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),2005,2005,ha,465832.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),2005,2005,kg/ha,1859.4,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),2005,2005,t,866187.0,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),2006,2006,ha,618959.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),2006,2006,kg/ha,2301.3,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),2006,2006,t,1424400.0,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),2007,2007,ha,585291.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),2007,2007,kg/ha,2334.2,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),2007,2007,t,1366158.0,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),2008,2008,ha,539877.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),2008,2008,kg/ha,2244.2,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),2008,2008,t,1211566.0,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),2009,2009,ha,911942.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),2009,2009,kg/ha,2069.2,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),2009,2009,t,1887010.0,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),2010,2010,ha,1080556.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),2010,2010,kg/ha,2587.1,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),2010,2010,t,2795483.0,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),2011,2011,ha,1101785.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),2011,2011,kg/ha,2741.4,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),2011,2011,t,3020380.0,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),2012,2012,ha,1074658.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),2012,2012,kg/ha,2654.5,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),2012,2012,t,2852687.0,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),2013,2013,ha,997880.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),2013,2013,kg/ha,2538.2,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),2013,2013,t,2532800.0,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),2014,2014,ha,1205202.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),2014,2014,kg/ha,2780.2,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),2014,2014,t,3350671.0,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),2015,2015,ha,863818.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),2015,2015,kg/ha,3031.0,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),2015,2015,t,2618221.0,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),2016,2016,ha,1157754.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),2016,2016,kg/ha,2481.6,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),2016,2016,t,2873052.0,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),2017,2017,ha,1433944.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),2017,2017,kg/ha,2515.1,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),2017,2017,t,3606549.0,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),2018,2018,ha,1086006.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),2018,2018,kg/ha,2205.2,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),2018,2018,t,2394906.98,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),2019,2019,ha,841693.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),2019,2019,kg/ha,2381.4,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),2019,2019,t,2004389.36,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),2020,2020,ha,1333519.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),2020,2020,kg/ha,2540.2,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),2020,2020,t,3387469.57,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),2021,2021,ha,1410102.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),2021,2021,kg/ha,2567.4,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),2021,2021,t,3620243.9,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),2022,2022,ha,1115489.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),2022,2022,kg/ha,2426.1,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),2022,2022,t,2706243.46,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),2023,2023,ha,1418369.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),2023,2023,kg/ha,2299.6,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),2023,2023,t,3261685.68,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5312,Area harvested,112,Maize (corn),2024,2024,ha,684402.0,A,Official value,,Maize_area,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5412,Yield,112,Maize (corn),2024,2024,kg/ha,2208.0,A,Official value,,Maize_yield,FAOSTAT_data_en_12-16-2026.csv
+QCL,Crops and livestock products,894,Zambia,5510,Production,112,Maize (corn),2024,2024,t,1511143.43,A,Official value,,Maize_production,FAOSTAT_data_en_12-16-2026.csv

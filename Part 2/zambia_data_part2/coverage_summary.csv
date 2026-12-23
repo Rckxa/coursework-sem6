@@ -1,0 +1,33 @@
+indicator,frequency,first_valid,last_valid,observations,missing
+GDP_Zambia,annual,1990,2025,36,0
+GDP_China,annual,1990,2025,36,0
+GDP_SA,annual,1990,2025,36,0
+GDP_DRC,annual,1990,2025,36,0
+FDI,annual,1990,2025,36,0
+External_debt,annual,1990,2025,36,0
+ODA,annual,1990,2023,34,2
+Reserves,annual,1990,2024,30,6
+Debt_service,annual,1990,2025,31,5
+Exchange_rate,annual,1990,2025,36,0
+Inflation,annual,1990,2025,36,0
+Copper_production,annual,1998,2022,25,11
+Maize_production,annual,1990,2024,35,1
+Maize_yield,annual,1990,2024,35,1
+Maize_area,annual,1990,2024,35,1
+BoZ_nominal_GDP_mn_ZMW,annual,2005,2025,21,15
+BoZ_current_account_mn_USD,annual,2005,2025,21,15
+BoZ_inflation_end_year_pct,annual,2005,2025,21,15
+BoZ_revenue_grants_mn_ZMW,annual,2005,2025,21,15
+BoZ_domestic_revenue_mn_ZMW,annual,2005,2025,21,15
+BoZ_expenditure_net_lending_mn_ZMW,annual,2005,2025,21,15
+BoZ_financing_mn_ZMW,annual,2005,2025,21,15
+BoZ_revenue_grants_pct_GDP,annual,2005,2025,21,15
+BoZ_expenditure_net_lending_pct_GDP,annual,2005,2025,21,15
+Copper_price,monthly,1992-01-01 00:00:00,2025-12-01 00:00:00,408,24
+Oil_price,monthly,1992-01-01 00:00:00,2025-12-01 00:00:00,408,24
+Fed_rate,monthly,1990-01-01 00:00:00,2025-12-01 00:00:00,432,0
+China_IP_yoy,monthly,2011-01-01 00:00:00,2022-11-01 00:00:00,143,289
+China_IP_index,monthly,2010-01-01 00:00:00,2022-11-01 00:00:00,155,277
+SOFR,daily,2018-04-03 00:00:00,2025-12-31 00:00:00,1935,7457
+VIX,daily,1990-01-02 00:00:00,2025-12-31 00:00:00,9092,300
+Dollar_index,daily,2006-01-02 00:00:00,2025-12-31 00:00:00,5013,4379

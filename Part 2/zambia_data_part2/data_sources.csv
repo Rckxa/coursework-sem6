@@ -1,0 +1,33 @@
+indicator,source,country,code,frequency,unit,downloaded_at_utc
+GDP_Zambia,WDI,ZMB,NY.GDP.MKTP.KD.ZG,annual,%,2026-12-23T10:03:52.060989+00:00
+GDP_China,WDI,CHN,NY.GDP.MKTP.KD.ZG,annual,%,2026-12-23T10:03:52.060989+00:00
+GDP_SA,WDI,ZAF,NY.GDP.MKTP.KD.ZG,annual,%,2026-12-23T10:03:52.060989+00:00
+GDP_DRC,WDI,COD,NY.GDP.MKTP.KD.ZG,annual,%,2026-12-23T10:03:52.060989+00:00
+FDI,WDI,ZMB,BX.KLT.DINV.WD.GD.ZS,annual,% of GDP,2026-12-23T10:03:52.060989+00:00
+External_debt,WDI,ZMB,DT.DOD.DECT.GN.ZS,annual,% of GNI,2026-12-23T10:03:52.060989+00:00
+ODA,WDI,ZMB,DT.ODA.ODAT.GN.ZS,annual,% of GNI,2026-12-23T10:03:52.060989+00:00
+Reserves,WDI,ZMB,FI.RES.TOTL.MO,annual,months of imports,2026-12-23T10:03:52.060989+00:00
+Debt_service,WDI,ZMB,DT.TDS.DECT.EX.ZS,annual,% of exports and primary income,2026-12-23T10:03:52.060989+00:00
+Exchange_rate,WDI,ZMB,PA.NUS.FCRF,annual,"local currency/USD, period average",2026-12-23T10:03:52.060989+00:00
+Inflation,WDI,ZMB,FP.CPI.TOTL.ZG,annual,%,2026-12-23T10:03:52.060989+00:00
+Copper_price,FRED,Global,PCOPPUSDM,monthly,USD/metric ton,2026-12-23T10:03:52.060989+00:00
+Oil_price,FRED,Global,POILBREUSDM,monthly,USD/barrel,2026-12-23T10:03:52.060989+00:00
+Fed_rate,FRED,USA,FEDFUNDS,monthly,%,2026-12-23T10:03:52.060989+00:00
+SOFR,FRED,USA,SOFR,daily,%,2026-12-23T10:03:52.060989+00:00
+VIX,FRED,USA,VIXCLS,daily,index,2026-12-23T10:03:52.060989+00:00
+Dollar_index,FRED,USA,DTWEXBGS,daily,index (January 2006 = 100),2026-12-23T10:03:52.060989+00:00
+Copper_production,USGS Minerals Yearbook,ZMB,"Table 20: Zambia, Total",annual,metric tonnes copper content,
+Maize_production,FAOSTAT QCL,ZMB,112 / 5510,annual,tonnes,
+Maize_yield,FAOSTAT QCL,ZMB,112 / 5412,annual,kg/ha,
+Maize_area,FAOSTAT QCL,ZMB,112 / 5312,annual,ha,
+China_IP_index,IMF Production Indexes,CHN,CHN.IND.IX.M,monthly,2010=100,
+China_IP_yoy,IMF Production Indexes,CHN,CHN.IND.YOY_PCH_PT.M,monthly,% year-on-year,
+BoZ_nominal_GDP_mn_ZMW,Bank of Zambia Financial and Other Statistics,ZMB,Table 1 (author calculation if % GDP),annual,million ZMW,
+BoZ_current_account_mn_USD,Bank of Zambia Financial and Other Statistics,ZMB,Table 1 (author calculation if % GDP),annual,million USD,
+BoZ_inflation_end_year_pct,Bank of Zambia Financial and Other Statistics,ZMB,Table 1 (author calculation if % GDP),annual,% end-year,
+BoZ_revenue_grants_mn_ZMW,Bank of Zambia Financial and Other Statistics,ZMB,Table 1 (author calculation if % GDP),annual,million ZMW,
+BoZ_domestic_revenue_mn_ZMW,Bank of Zambia Financial and Other Statistics,ZMB,Table 1 (author calculation if % GDP),annual,million ZMW,
+BoZ_expenditure_net_lending_mn_ZMW,Bank of Zambia Financial and Other Statistics,ZMB,Table 1 (author calculation if % GDP),annual,million ZMW,
+BoZ_financing_mn_ZMW,Bank of Zambia Financial and Other Statistics,ZMB,Table 1 (author calculation if % GDP),annual,million ZMW,
+BoZ_revenue_grants_pct_GDP,Bank of Zambia Financial and Other Statistics,ZMB,Table 1 (author calculation if % GDP),annual,% nominal GDP,
+BoZ_expenditure_net_lending_pct_GDP,Bank of Zambia Financial and Other Statistics,ZMB,Table 1 (author calculation if % GDP),annual,% nominal GDP,

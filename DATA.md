@@ -35,4 +35,12 @@ file: API_NY.GDP.PCAP.CD_DS2_en_csv_v2_121663
 
 9. Years (1990 - 2023)
 
+UPDATE: FOR BOTH ECON AND НИРС
+
+10. [Consumer Price Index (CPI) + Overall Annual Inflation](https://zambia.opendataforafrica.org/ukxlqoc/prices-statistics-2012-2025#)
+
+11. [Trade Stats](https://zambia.opendataforafrica.org/gklegzd/trade-statistics-2025)
+
+
+
 
